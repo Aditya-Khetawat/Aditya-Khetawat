@@ -173,11 +173,11 @@
 
 ## 🌐 &nbsp; Let's Connect
 
-<!-- TODO: replace YOUR-LINKEDIN and YOUR-HANDLE with your real profiles -->
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Twitter](https://img.shields.io/badge/Twitter-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/YOUR-HANDLE)
+[![Portfolio](https://img.shields.io/badge/Portfolio-11998E?style=for-the-badge&logo=vercel&logoColor=white)](https://adityakhetawat.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-khetawat)
+[![Twitter](https://img.shields.io/badge/Twitter-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/aditya__irl)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityakhetawat08@gmail.com)
 
 </div>
