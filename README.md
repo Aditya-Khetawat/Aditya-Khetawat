@@ -40,8 +40,8 @@ CS (AI/ML) at Manipal University Jaipur. Previously at ONGC, PwC, and a semester
 ### Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,cpp,react,nextjs,nodejs,fastapi,flask,spring,tailwind,pytorch,sklearn,postgres,mongodb,prisma,docker,aws,githubactions,vercel&perline=11&theme=dark">
-  <img alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Node.js, FastAPI, Flask, Spring Boot, Tailwind CSS, PyTorch, scikit-learn, PostgreSQL, MongoDB, Prisma, Docker, AWS, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,react,nextjs,nodejs,fastapi,flask,spring,tailwind,pytorch,sklearn,postgres,mongodb,prisma,docker,aws,githubactions,vercel&perline=11&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ccpp%2Creact%2Cnextjs%2Cnodejs%2Cfastapi%2Cflask%2Cspring%2Ctailwind%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cprisma%2Cdocker%2Caws%2Cgithubactions%2Cvercel&perline=11&theme=dark">
+  <img alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Node.js, FastAPI, Flask, Spring Boot, Tailwind CSS, PyTorch, scikit-learn, PostgreSQL, MongoDB, Prisma, Docker, AWS, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ccpp%2Creact%2Cnextjs%2Cnodejs%2Cfastapi%2Cflask%2Cspring%2Ctailwind%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cprisma%2Cdocker%2Caws%2Cgithubactions%2Cvercel&perline=11&theme=light">
 </picture>
 
 <br><br>
