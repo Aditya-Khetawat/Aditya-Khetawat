@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Aditya Khetawat, Full-stack and AI Engineer, Kolkata, India" src="./assets/header-light.svg" width="100%">
+  <img alt="Aditya Khetawat, Full-stack and AI Engineer" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -10,6 +10,10 @@
 I build software end to end, from the database schema to the last pixel, and I care most about the part where it actually ships. Lately that means AI agents, trading tools and developer tooling: things that are useful first and impressive second.
 
 CS (AI/ML) at Manipal University Jaipur. Previously at ONGC, PwC, and a semester at Montanuniversität Leoben in Austria. **Open to internships and 2027 new-grad roles.**
+
+### Stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Tech stack. Languages: Python, TypeScript, JavaScript, Java, C++, MATLAB, SQL. Frontend: React, Next.js, Tailwind, HTML, CSS. Backend: Node.js, Express, FastAPI, Flask, Spring Boot, Prisma, REST APIs. AI/ML: PyTorch, scikit-learn, LLM agents, tool calling, LLM evals, Gemini, Groq, Ollama, Hugging Face, Pandas, NumPy. Data and DevOps: PostgreSQL, MongoDB, SQLite, Supabase, Docker, AWS, GitHub Actions, Vercel, Git." src="./assets/stack-light.svg" width="100%"></picture>
 
 ### Selected work
 
@@ -36,13 +40,6 @@ CS (AI/ML) at Manipal University Jaipur. Previously at ONGC, PwC, and a semester
 - 🥈 **2nd place**, HPE × MUJ Synergy 2026, with AlertLens
 - 🥉 **3rd of 65 teams**, Ensylon AIOps Challenge 2026, Pune
 - 🎓 **Merit scholar**, 1 of 13 chosen from 700+ for Montanuniversität Leoben
-
-### Toolbox
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ccpp%2Creact%2Cnextjs%2Cnodejs%2Cfastapi%2Cflask%2Cspring%2Ctailwind%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cprisma%2Cdocker%2Caws%2Cgithubactions%2Cvercel&perline=11&theme=dark">
-  <img alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Node.js, FastAPI, Flask, Spring Boot, Tailwind CSS, PyTorch, scikit-learn, PostgreSQL, MongoDB, Prisma, Docker, AWS, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ccpp%2Creact%2Cnextjs%2Cnodejs%2Cfastapi%2Cflask%2Cspring%2Ctailwind%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cprisma%2Cdocker%2Caws%2Cgithubactions%2Cvercel&perline=11&theme=light">
-</picture>
 
 <br><br>
 

@@ -7,6 +7,7 @@ card into ./assets. Edit the data at the bottom and re-run to update; a daily
 GitHub Action re-runs it so the city stays current.
 Palette and type mirror adityakhetawat.vercel.app.
 """
+import base64
 import datetime as dt
 import math
 import os
@@ -277,14 +278,14 @@ def banner(theme):
         extra.append("".join(birds))
 
     title = "Aditya Khetawat"
-    sub = "FULL-STACK &amp; AI ENGINEER  ·  KOLKATA, INDIA"
+    sub = "FULL-STACK &amp; AI ENGINEER"
     text = (
         f'<text x="640" y="134" text-anchor="middle" font-family="{SERIF}" font-size="76" '
         f'fill="{p["inkShadow"]}" opacity=".55" transform="translate(3 3)">{title}</text>'
         f'<text x="640" y="134" text-anchor="middle" font-family="{SERIF}" font-size="76" '
         f'fill="{p["ink"]}">{title}</text>'
         f'<text x="640" y="176" text-anchor="middle" font-family="{MONO}" font-size="17" '
-        f'letter-spacing="3.5" fill="{p["sub"]}">{sub}<tspan class="cur" fill="{p["live"]}"> █</tspan></text>'
+        f'letter-spacing="5" fill="{p["sub"]}">{sub}<tspan class="cur" fill="{p["live"]}"> █</tspan></text>'
     )
 
     style = """
@@ -323,7 +324,7 @@ def banner(theme):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{BW}" height="{BH}" viewBox="0 0 {BW} {BH}" '
         f'role="img" aria-labelledby="t">'
-        f'<title id="t">Aditya Khetawat, Full-stack and AI Engineer, Kolkata, India</title>{style}'
+        f'<title id="t">Aditya Khetawat, Full-stack and AI Engineer</title>{style}'
         f'<defs><clipPath id="r"><rect width="{BW}" height="{BH}" rx="18"/></clipPath></defs>'
         f'<g clip-path="url(#r)" shape-rendering="crispEdges">{"".join(sky)}{"".join(rects)}{"".join(extra)}</g>'
         f'{text}</svg>'
@@ -502,6 +503,86 @@ def city(theme, days):
     )
 
 
+STACK = [
+    ("Languages", [("py", "Python"), ("ts", "TypeScript"), ("js", "JavaScript"), ("java", "Java"),
+                   ("cpp", "C++"), ("matlab", "MATLAB")], ["SQL"]),
+    ("Frontend", [("react", "React"), ("nextjs", "Next.js"), ("tailwind", "Tailwind"), ("html", "HTML"),
+                  ("css", "CSS")], []),
+    ("Backend", [("nodejs", "Node.js"), ("express", "Express"), ("fastapi", "FastAPI"), ("flask", "Flask"),
+                 ("spring", "Spring Boot"), ("prisma", "Prisma")], ["REST APIs"]),
+    ("AI / ML", [("pytorch", "PyTorch"), ("sklearn", "scikit-learn")],
+     ["LLM agents", "Tool calling", "LLM evals", "Gemini", "Groq", "Ollama", "Hugging Face", "Pandas", "NumPy"]),
+    ("Data & DevOps", [("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("sqlite", "SQLite"),
+                       ("supabase", "Supabase"), ("docker", "Docker"), ("aws", "AWS"),
+                       ("githubactions", "Actions"), ("vercel", "Vercel"), ("git", "Git")], []),
+]
+
+_icon_cache = {}
+
+
+def icon_uri(name, theme):
+    """Fetch one skillicons.dev logo and return it as a data URI, so the card has no runtime dependency."""
+    key = (name, theme)
+    if key not in _icon_cache:
+        req = urllib.request.Request(f"https://skillicons.dev/icons?i={name}&theme={theme}",
+                                     headers={"User-Agent": "profile-readme-builder"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            svg = r.read()
+        if len(svg) < 400:
+            raise ValueError(f"skillicons has no icon named {name!r}")
+        _icon_cache[key] = "data:image/svg+xml;base64," + base64.b64encode(svg).decode()
+    return _icon_cache[key]
+
+
+def stack_card(theme):
+    t = UI[theme]
+    CW, x_icons, slot, size, row_h, pad = 1200, 216, 100, 56, 132, 20
+    rows = []
+    for r, (label, icons, chips) in enumerate(STACK):
+        y0 = pad + r * row_h
+        cy = y0 + row_h / 2
+        if r:
+            rows.append(f'<line x1="40" y1="{y0}" x2="{CW-40}" y2="{y0}" stroke="{t["rule"]}"/>')
+        rows.append(f'<text x="40" y="{cy+6}" font-family="{MONO}" font-size="16" letter-spacing="1.6" '
+                    f'fill="{t["muted"]}">{escape(label.upper())}</text>')
+        x = x_icons
+        for key, name in icons:
+            rows.append(f'<image x="{x + (slot-size)/2}" y="{cy-44}" width="{size}" height="{size}" '
+                        f'href="{icon_uri(key, theme)}"/>'
+                        f'<text x="{x + slot/2}" y="{cy+38}" text-anchor="middle" font-family="{SANS}" '
+                        f'font-size="17" fill="{t["muted"]}">{escape(name)}</text>')
+            x += slot
+        if chips:  # tools without a logo: pills, wrapped to fit
+            cx, lines = x + 10, [[]]
+            width_left = CW - 40 - cx
+            used = 0
+            for c in chips:
+                w = int(len(c) * 9.8) + 28
+                if used + w > width_left and lines[-1]:
+                    lines.append([])
+                    used = 0
+                lines[-1].append((c, w))
+                used += w + 8
+            top = cy - (len(lines) * 38 - 6) / 2
+            for li, line in enumerate(lines):
+                px = cx
+                for c, w in line:
+                    py = top + li * 38
+                    rows.append(f'<rect x="{px}" y="{py}" width="{w}" height="32" rx="16" fill="{t["surface2"]}" '
+                                f'stroke="{t["rule"]}"/>'
+                                f'<text x="{px + w/2}" y="{py+21.5}" text-anchor="middle" font-family="{MONO}" '
+                                f'font-size="16" fill="{t["muted"]}">{escape(c)}</text>')
+                    px += w + 8
+    CH = pad * 2 + row_h * len(STACK)
+    names = ", ".join(n for _, icons, chips in STACK for n in [i[1] for i in icons] + chips)
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" '
+        f'role="img" aria-labelledby="t"><title id="t">Tech stack: {escape(names)}</title>'
+        f'<rect x=".5" y=".5" width="{CW-1}" height="{CH-1}" rx="16" fill="{t["surface"]}" stroke="{t["rule"]}"/>'
+        f'{"".join(rows)}</svg>'
+    )
+
+
 def chip_row(chips, x, y, t):
     out, cx = [], x
     for c in chips:
@@ -619,6 +700,10 @@ def main():
                  f"research-pincheck-{theme}.svg": research(theme, RESEARCH)}
         if days:
             files[f"contributions-{theme}.svg"] = city(theme, days)
+        try:
+            files[f"stack-{theme}.svg"] = stack_card(theme)
+        except Exception as exc:
+            print(f"stack card not refreshed: {exc}")
         for slug, *rest in PROJECTS:
             files[f"card-{slug}-{theme}.svg"] = card(theme, *rest)
         for name, svg in files.items():
