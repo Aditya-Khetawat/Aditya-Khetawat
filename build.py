@@ -512,6 +512,8 @@ STACK = [
                  ("spring", "Spring Boot"), ("prisma", "Prisma")], ["REST APIs"]),
     ("AI / ML", [("pytorch", "PyTorch"), ("sklearn", "scikit-learn")],
      ["LLM agents", "Tool calling", "LLM evals", "Gemini", "Groq", "Ollama", "Hugging Face", "Pandas", "NumPy"]),
+    ("Testing", [("vitest", "Vitest"), ("jest", "Jest")],
+     ["pytest", "Playwright", "Hypothesis", "Deterministic simulation", "Property-based testing"]),
     ("Data & DevOps", [("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("sqlite", "SQLite"),
                        ("supabase", "Supabase"), ("docker", "Docker"), ("aws", "AWS"),
                        ("githubactions", "Actions"), ("vercel", "Vercel"), ("git", "Git")], []),
@@ -670,9 +672,9 @@ PROJECTS = [
     ("intentreceipt", "03", "IntentReceipt", "Signed, passkey-confirmed receipts for what your AI agent was asked to buy on PayPal.",
      "live", "LIVE", [("100%", "citations verified"), ("81 + 19", "unit + E2E tests"), ("6", "safety invariants")],
      ["Next.js", "WebAuthn", "PayPal", "Groq"]),
-    ("alertlens", "04", "AlertLens", "Turns hundreds of alerts into a handful of real incidents, each with a root cause.",
-     "award", "2ND · HPE SYNERGY", [("97%", "root cause, 80 runs"), ("TF-IDF", "+ DBSCAN"), ("4", "person team")],
-     ["Python", "FastAPI", "scikit-learn", "Next.js"]),
+    ("faultbed", "04", "faultbed", "Deterministic simulation testing for the timing bugs in async Python services and AI agents.",
+     "live", "ON PYPI", [("10/10", "planted bugs found"), ("55 ms", "median time to find"), ("7", "OSS projects hunted")],
+     ["Python", "asyncio", "Hypothesis", "pytest"]),
 ]
 
 RESEARCH = dict(

@@ -13,7 +13,7 @@ CS (AI/ML) at Manipal University Jaipur. Previously at ONGC, PwC, and a semester
 
 ### Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Tech stack. Languages: Python, TypeScript, JavaScript, Java, C++, MATLAB, SQL. Frontend: React, Next.js, Tailwind, HTML, CSS. Backend: Node.js, Express, FastAPI, Flask, Spring Boot, Prisma, REST APIs. AI/ML: PyTorch, scikit-learn, LLM agents, tool calling, LLM evals, Gemini, Groq, Ollama, Hugging Face, Pandas, NumPy. Data and DevOps: PostgreSQL, MongoDB, SQLite, Supabase, Docker, AWS, GitHub Actions, Vercel, Git." src="./assets/stack-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="Tech stack. Languages: Python, TypeScript, JavaScript, Java, C++, MATLAB, SQL. Frontend: React, Next.js, Tailwind, HTML, CSS. Backend: Node.js, Express, FastAPI, Flask, Spring Boot, Prisma, REST APIs. AI/ML: PyTorch, scikit-learn, LLM agents, tool calling, LLM evals, Gemini, Groq, Ollama, Hugging Face, Pandas, NumPy. Testing: Vitest, Jest, pytest, Playwright, Hypothesis, deterministic simulation, property-based testing. Data and DevOps: PostgreSQL, MongoDB, SQLite, Supabase, Docker, AWS, GitHub Actions, Vercel, Git." src="./assets/stack-light.svg" width="100%"></picture>
 
 ### Selected work
 
@@ -23,7 +23,7 @@ CS (AI/ML) at Manipal University Jaipur. Previously at ONGC, PwC, and a semester
 </p>
 <p>
   <a href="https://github.com/Aditya-Khetawat/intent-receipt"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-intentreceipt-dark.svg"><img alt="IntentReceipt: passkey-signed receipts for AI-agent purchases on PayPal. 100% citations verified." src="./assets/card-intentreceipt-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Aditya0105singh/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-alertlens-dark.svg"><img alt="AlertLens: alert correlation engine, 2nd place at HPE Synergy 2026. Root cause found in 97% of 80 runs." src="./assets/card-alertlens-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/Aditya-Khetawat/faultbed"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-faultbed-dark.svg"><img alt="faultbed: deterministic simulation testing for async Python services and AI agents, on PyPI. Found all 10 planted bugs, median 55 ms." src="./assets/card-faultbed-light.svg" width="49%"></picture></a>
 </p>
 
 ### Research
